@@ -1,56 +1,56 @@
 {
- "updatedAt": "2026-12-04T13:49:16.824127+00:00",
- "updatedIST": "04 Dec 2026, 07:19:16 PM",
+ "updatedAt": "2026-12-07T12:19:07.105507+00:00",
+ "updatedIST": "07 Dec 2026, 05:49:07 PM",
  "quotes": {
   "KPITTECH": {
-   "price": 511.4,
-   "prevClose": 509.5,
-   "dayPct": 0.37
+   "price": 547.9,
+   "prevClose": 511.4,
+   "dayPct": 7.14
   },
   "AKUMS": {
-   "price": 850.9,
-   "prevClose": 815.1,
-   "dayPct": 4.39
+   "price": 869.15,
+   "prevClose": 850.9,
+   "dayPct": 2.14
   },
   "JAYNECOIND": {
-   "price": 94.51,
-   "prevClose": 91.8,
-   "dayPct": 2.95
+   "price": 95.26,
+   "prevClose": 94.51,
+   "dayPct": 0.79
   },
   "IIFLCAPS": {
-   "price": 347.05,
-   "prevClose": 348.0,
-   "dayPct": -0.27
+   "price": 339.65,
+   "prevClose": 347.05,
+   "dayPct": -2.13
   },
   "KTKBANK": {
-   "price": 321.45,
-   "prevClose": 315.45,
-   "dayPct": 1.9
+   "price": 321.75,
+   "prevClose": 322.75,
+   "dayPct": -0.31
   },
   "TMB": {
-   "price": 781.3,
-   "prevClose": 785.5,
-   "dayPct": -0.53
+   "price": 760.8,
+   "prevClose": 781.3,
+   "dayPct": -2.62
   },
   "DCBBANK": {
-   "price": 210.65,
-   "prevClose": 206.0,
-   "dayPct": 2.26
+   "price": 219.11,
+   "prevClose": 210.16,
+   "dayPct": 4.26
   },
   "CYIENTDLM": {
-   "price": 834.55,
-   "prevClose": 879.25,
-   "dayPct": -5.08
+   "price": 875.35,
+   "prevClose": 836.8,
+   "dayPct": 4.61
   },
   "TRIVENI": {
-   "price": 265.84,
-   "prevClose": 242.8,
-   "dayPct": 9.49
+   "price": 270.69,
+   "prevClose": 270.19,
+   "dayPct": 0.19
   },
   "PARAS": {
-   "price": 1533.5,
-   "prevClose": 1433.0,
-   "dayPct": 7.01
+   "price": 1478.1,
+   "prevClose": 1535.0,
+   "dayPct": -3.71
   }
  }
 }
