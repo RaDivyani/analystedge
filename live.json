@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T16:49:10.095835+00:00",
- "updatedIST": "24 Dec 2026, 10:19:10 PM",
+ "updatedAt": "2026-12-25T09:39:45.401958+00:00",
+ "updatedIST": "25 Dec 2026, 03:09:45 PM",
  "quotes": {
   "KPITTECH": {
    "price": 548.0,
@@ -36,6 +36,11 @@
    "price": 201.91,
    "prevClose": 207.49,
    "dayPct": -2.69
+  },
+  "INDIGRID": {
+   "price": 163.93,
+   "prevClose": 163.75,
+   "dayPct": 0.11
   },
   "CYIENTDLM": {
    "price": 931.2,
